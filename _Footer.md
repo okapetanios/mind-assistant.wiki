@@ -1,1 +1,1 @@
-[HOME](https://github.com/okapetanios/mind-assistant/wiki)
+[HOME](https://github.com/okapetanios/mind-assistant/wiki)[PROTOTYPE](https://github.com/okapetanios/mind-assistant/wiki/PROTOTYPE)
