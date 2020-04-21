@@ -1,0 +1,1 @@
+Open https://mind-assistant.herokuapp.com/
